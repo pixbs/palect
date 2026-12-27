@@ -66,7 +66,11 @@ S3 Canvas, layout, text
 S4 Tokens and components
 S5 Agents
 S6 Branches and merge
-S7 Ready to use'
+S7 Ready to use
+S8 Code link
+S9 Comments
+S10 System health
+S11 Teams as a product'
 
 # compare runs at the end of a pipe, in a shell of its own, so it counts in a file.
 differences="$(mktemp)"

@@ -39,7 +39,7 @@ A change to the repository's rules is a pull request to these files. The owner r
 4. Open one pull request: `Closes #n`, then up to three lines on what changed.
 5. When the required checks pass: `gh pr merge <n> --squash --auto`.
 
-- Milestones are S0 to S7, in order.
+- Milestones are S0 to S11, in order. S0 to S7 are the first scope.
 - `conventions` is the only required check now. The part that builds the check `ci` (format, lint, tests, build) also adds it to `.github/rulesets/main.json`.
 
 ## Tests
