@@ -1,0 +1,14 @@
+# Secrets. Nothing that starts with .env is committed, except the example.
+.env*
+!.env.example
+*.pem
+
+# Local tool state
+.claude/settings.local.json
+.claude/worktrees/
+
+# Build output
+/target/
+
+# System files
+.DS_Store
