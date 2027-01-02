@@ -28,6 +28,6 @@ Above about 800 hand-written lines, split the issue.
 - Commits, pull requests, issues and comments carry no co-author line for a tool, no "generated with" footer and no session link. A branch carries no tool's name.
 - The commit hook removes such lines and refuses the commit if any are left. `conventions` fails on what still gets through.
 
-## Licence
+## License
 
-A contribution comes under the licence named in [README.md](README.md).
+A contribution comes under the license named in [README.md](README.md).
