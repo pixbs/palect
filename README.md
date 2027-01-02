@@ -9,8 +9,8 @@ Early: nothing to run yet. The [milestones](https://github.com/pixbs/palect/mile
 - [CONTRIBUTING.md](CONTRIBUTING.md): how an issue becomes a pull request, and what the checks enforce.
 - [AGENTS.md](AGENTS.md): the rules for coding agents.
 
-## Licence
+## License
 
 - The code: [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), your choice.
-- What came from others stays under its own licence: see [NOTICE](NOTICE).
+- What came from others stays under its own license: see [NOTICE](NOTICE).
 - Not licensed: the name and the mark.

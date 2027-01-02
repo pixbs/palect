@@ -47,13 +47,13 @@ A change to the repository's rules is a pull request to these files. The owner r
 - One group, one command.
 - Unit tests stand beside the code.
 - The other groups are folders in `tests/`: `image/`, `structure/`, `input/`, `swarm/`, `merge/`, and `fixtures/` for shared files. Each folder comes with the part that first fills it. No empty folders.
-- A test asserts a behaviour the issue lists.
+- A test asserts a behavior the issue lists.
 
 ## Smallest diff that passes
 
 - Only what the issue lists. Nothing public without a caller.
 - A comment is one sentence that says why.
-- A new dependency needs a reason in the pull request and a licence that fits ours. Code copied from others gets an entry in `NOTICE`.
+- A new dependency needs a reason in the pull request and a license that fits ours. Code copied from others gets an entry in `NOTICE`.
 
 ## Writing
 
@@ -63,6 +63,7 @@ For README, docs, issues, pull requests, comments and chat answers:
 - Short sentences, small words. Fragments are fine. A needed technical term stays.
 - One idea per bullet. Headings only when they help to find things. A table to compare.
 - Same word for the same thing, same shape for the same kind of text.
+- American English: color, license, behavior. Dates month first: Dec 28.
 - No text that repeats what a label already shows.
 - Short never drops a fact, a warning or an error. Code, quotes and legal text stay exact.
 - Never guess. No source: say unknown, or ask.

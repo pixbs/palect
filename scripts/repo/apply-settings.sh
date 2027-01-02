@@ -52,7 +52,7 @@ security='{
 topics='{ "names": ["design-tool", "rust"] }'
 actions='{ "enabled": true, "allowed_actions": "all", "sha_pinning_required": true }'
 workflow_token='{ "default_workflow_permissions": "read", "can_approve_pull_request_reviews": false }'
-# name|colour|description
+# name|color|description
 labels='feature|1f6feb|Something new, from the roadmap
 bug|d73a4a|Something that does not work as specified
 chore|8b949e|Upkeep: dependencies, tooling, settings
