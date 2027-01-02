@@ -50,8 +50,28 @@ The look of the editor is approved. No design round comes before an issue: who b
 - `docs/design/` shows the look in five pictures at 1440 x 900: the editor with components, page menu, layers and tokens, and the page of a new tab. Take spacing, type, colors and icons from them.
 - A screen they do not show follows the same look: flat, one accent, tiles for things with a look, lists for the rest, room at the end of a panel.
 - Render the screen, look at it, fix it. Then open the pull request.
-- Keys and states of a UI part (button, field, menu, tabs) come from Porcelain, the headless kit `pixbs/porcelain`. Palect paints the part. A part Porcelain lacks is added there, not built or copied here. Cost: a second repository and pull request.
+- A UI part with standard keys comes from Porcelain, and Palect paints it: see "Porcelain".
 - The look's rules as text are in the owner's private notes. Without them, as in a cloud session: work from the pictures.
+
+## Porcelain
+
+The headless kit `pixbs/porcelain` holds every UI part with standard keys: button, checkbox, tabs, slider, menu, list, select, dialog, tree, grid and the like. Standard means the ARIA Authoring Practices list its keys. Also from there: the field frame, notices, the place of a popup, selection.
+
+| From Porcelain | Stays here |
+|---|---|
+| What a part is and what it says to a screen reader: role, name, state | The widget tree, focus, layers, layout |
+| What each key and press does: it goes in, what should happen comes out | Text editing, scrolling, drag and drop, the key map |
+| The table from a part to an AccessKit node | The AccessKit tree, painting, pointer events, timers |
+| Sums: the place of a popup, the pointer's way into a submenu | |
+
+- A part Porcelain lacks is added there first, not built or copied here: an issue and a pull request in `pixbs/porcelain`, then a tag there, then the pull request here.
+- An issue here names what it takes under `Needs`, as `pixbs/porcelain#n`. One that is still open is built first, there.
+- Porcelain names no app: its issues, code and tests never say Palect.
+- `Cargo.toml` takes `porcelain-core` by a fixed Git tag. A newer tag comes with the pull request that needs it. No tag yet on what you need: set the next one on Porcelain's `main`, as its `AGENTS.md` says.
+- While working, a local path through `[patch]` is fine. It is never merged.
+- Porcelain's `accesskit` and ours are the same version. Moving one moves the other.
+- A proof that is thrown away needs no Porcelain.
+- Cost: a second repository, pull request and tag for each new part.
 
 ## Tests
 
