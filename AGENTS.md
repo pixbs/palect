@@ -28,6 +28,7 @@ The commit hook and `.claude/hooks/guard.js` enforce the first on your machine. 
 | `scripts/repo/apply-settings.sh` | GitHub settings, labels and milestones |
 | `.github/rulesets/` | The rules of `main` and of Actions |
 | `.github/workflows/conventions.yml` | The required check |
+| `docs/design/` | Pictures of the approved look of the editor |
 
 A change to the repository's rules is a pull request to these files. The owner runs the script after the merge.
 
@@ -41,6 +42,16 @@ A change to the repository's rules is a pull request to these files. The owner r
 
 - Milestones are S0 to S11, in order. S0 to S7 are the first scope.
 - `conventions` is the only required check now. The part that builds the check `ci` (format, lint, tests, build) also adds it to `.github/rulesets/main.json`.
+
+## Design
+
+The look of the editor is approved. No design round comes before an issue: who builds a screen designs it.
+
+- `docs/design/` shows the look in five pictures at 1440 x 900: the editor with components, page menu, layers and tokens, and the page of a new tab. Take spacing, type, colors and icons from them.
+- A screen they do not show follows the same look: flat, one accent, tiles for things with a look, lists for the rest, room at the end of a panel.
+- Render the screen, look at it, fix it. Then open the pull request.
+- Keys and states of a UI part (button, field, menu, tabs) come from Porcelain, the headless kit `pixbs/porcelain`. Palect paints the part. A part Porcelain lacks is added there, not built or copied here. Cost: a second repository and pull request.
+- The look's rules as text are in the owner's private notes. Without them, as in a cloud session: work from the pictures.
 
 ## Tests
 
